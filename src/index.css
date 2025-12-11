@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  color: #166534;
+}
+
+button {
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Navbar cantik */
+nav {
+  background: linear-gradient(to right, #166534, #22c55e);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Card tanaman glow */
+.plant-card {
+  transition: all 0.4s ease;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.plant-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(34, 197, 94, 0.25);
+}
+
+/* Cart item */
+.cart-item {
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s;
+}
+
+.cart-item:hover {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* Home page hero */
+.hero {
+  background: linear-gradient(rgba(22, 101, 52, 0.8), rgba(34, 197, 94, 0.8)),
+              url('https://images.unsplash.com/photo-1585312237870-6c4e3e2fc35a?w=1600') center/cover;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* Footer */
+footer {
+  background: #166534;
+  margin-top: auto;
+}
